@@ -1,2 +1,57 @@
-# RSS-Radar
-AI-powered development project: A lightweight RSS monitoring tool with keyword filtering, scheduled checks, deduplication and local history storage.
+# 📡 RSS Radar — 24小时自动信息监控工具
+
+一个通过 AI 辅助编程开发的轻量级 RSS 信息监控工具，让程序代替我们反复刷新网页。
+
+## ✨ 项目功能
+
+- 支持公开 RSS / Atom 信息源
+- 自定义关键词过滤
+- 后台定时检测
+- 自动识别新增内容
+- 重复消息过滤
+- SQLite 本地历史记录
+- 浏览器桌面通知
+- 响应式网页操作界面
+- 无需付费 API
+
+## 🚀 快速开始
+
+1. 下载本项目源码并解压。
+2. 安装 Python 3。
+3. Windows 用户双击 start_windows.bat。
+4. 在浏览器中打开 http://127.0.0.1:8765。
+5. 添加 RSS 信息源，设置关键词和监控间隔。
+6. 保存设置并启动检测。
+
+## 🛠 技术栈
+
+Python · SQLite · HTML · CSS · JavaScript
+
+## 🧪 测试结果
+
+使用本地构造的 RSS 数据源完成核心功能测试：
+
+- 首次检测：发现 1 条匹配内容
+- 重复检测：新增 0 条
+- 数据源更新后：发现 1 条新增内容
+- 历史记录：成功保存 2 条
+
+公网连通性、长期运行稳定性及桌面通知仍需进一步验证。
+
+## ⚠️ 注意事项
+
+24小时监控需要运行程序的设备保持开机及联网。
+
+本项目仅用于公开信息监控，不绕过登录、验证码或访问限制，不采集私人信息。
+
+## 🎬 视频教程
+
+B站完整开发及演示视频：
+
+【替换为你的B站视频链接】
+
+## 📄 License
+
+MIT License
+
+如果这个项目对你有帮助，欢迎点个 Star ⭐。
